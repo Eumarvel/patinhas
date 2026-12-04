@@ -1,15 +1,17 @@
 {
-  "selectedPlan": null,
-  "plans": [
+  "animals": [
     {
-      "id": "basico",
-      "name": "Básico",
-      "price": 9.99
-    },
-    {
-      "id": "premium",
-      "name": "Premium",
-      "price": 12.99
+      "id": "thor",
+      "name": "Thor",
+      "status": "Perdido",
+      "species": "Cachorro",
+      "description": "Cachorro caramelo, muito dócil e brincalhão. Sente falta da família",
+      "characteristics": "Porte médio, pelagem caramelo com peito branco, usa coleira preta.",
+      "region": "São Paulo - SP",
+      "neighborhood": "Vila Madalena",
+      "date": "2025-04-12",
+      "image": "https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&w=900&q=85",
+      "phone": "(11) 98765-4321"
     }
   ]
 }
