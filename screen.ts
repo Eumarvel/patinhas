@@ -3,7 +3,7 @@ import type { TemporaryDatabase } from '../shared/database';
 
 export type { Animal, AnimalStatus, TemporaryDatabase } from '../shared/database';
 
-export const screenId = 'planos' as const;
+export const screenId = 'cadastro' as const;
 
 export function readScreenDatabase(): TemporaryDatabase {
     return readTemporaryDatabase(screenId);
