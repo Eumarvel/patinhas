@@ -1,15 +1,5 @@
 {
-  "selectedPlan": null,
-  "plans": [
-    {
-      "id": "basico",
-      "name": "Básico",
-      "price": 9.99
-    },
-    {
-      "id": "premium",
-      "name": "Premium",
-      "price": 12.99
-    }
-  ]
+  "animals": [],
+  "users": [],
+  "selectedPlan": null
 }
